@@ -1,0 +1,25 @@
+name,banks,depth,width,ports,type,bits
+G,32,157,160,1R,ROM,803840
+F,32,157,9,1R,ROM,45216
+T0,2,156,160,1R,ROM,49920
+tails,1,4,144,1R,ROM,576
+rho,16,79,48,2R or 1W,RAM,60672
+rhoDE,2,79,48,2R or 1W,RAM,7584
+hard,2,1,313,taps,FF,626
+v,2,1,313,taps,FF,626
+syndrome,2,1,156,taps,FF,312
+dispatch,2,8,4,taps,FF,64
+list,8,40,128,1R or 1W,RAM,40960
+special,6,20,16,1R or 1W,RAM,1920
+loss,2,64,21,taps,FF,2688
+columns,8,13,313,rotate,FF,32552
+projection,8,2,313,taps,FF,5008
+route,8,5,334,taps,FF,13360
+Sbuffer,8,12,30,taps,FF,2880
+steerMask,8,1,156,taps,FF,1248
+SD,8,12,63,cells,FF,6048
+local,8,1,1332,taps,FF,10656
+table,8,8,19,taps,FF,1216
+risk,2,16,24,taps,FF,768
+expand,64,1,63,taps,FF,4032
+score,16,1,64,taps,FF,1024

@@ -1,0 +1,16 @@
+wave,stage,start,stop,cycles
+-,input,0,79,79
+-,marginal+fanout,79,89,10
+-,T0||risk,89,262,173
+0,project+S,262,435,173
+0,fetch+D,435,778,343
+0,local,778,928,150
+0,expand+loss,928,1250,322
+1,project+S,1250,1423,173
+1,fetch+D,1423,1766,343
+1,local,1766,1916,150
+1,expand+loss,1916,2238,322
+-,anchor,2238,2245,7
+-,preload,2245,2308,63
+-,PW,2308,2481,173
+-,out,2481,2504,23

@@ -1,0 +1,32 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+100% tests passed, 0 tests failed out of 13
+n=41 width=192 banks=224 BP=24+24 full=3072 exhaustive=384 PASS
+n=85 width=192 banks=224 BP=15+33 full=4224 exhaustive=384 PASS
+n=145 width=192 banks=224 BP=3+45 full=5760 exhaustive=384 PASS
+n=25 width=192 banks=224 BP=25+23 full=2944 exhaustive=384 PASS
+n=49 width=192 banks=224 BP=16+32 full=4096 exhaustive=384 PASS
+n=81 width=192 banks=224 BP=11+37 full=4736 exhaustive=384 PASS
+n=121 width=192 banks=224 BP=5+43 full=5504 exhaustive=384 PASS
+n=169 width=192 banks=224 BP=5+43 full=5504 exhaustive=384 PASS
+online GE=0 wrapped allocations=0 BP=384
+n=221 width=320 banks=224 BP=3+45 full=5760 exhaustive=384 PASS
+n=313 width=320 banks=224 BP=2+46 full=5888 exhaustive=384 PASS
+n=225 width=320 banks=224 BP=1+47 full=6016 exhaustive=384 PASS
+online GE=0 wrapped allocations=0 BP=144
+n=421 width=448 banks=224 BP=1+47 full=6016 exhaustive=384 PASS
+online GE=0 wrapped allocations=0 BP=48
+trace PASS
+holdout PASS
+{'code': 'u5', 'frames': 7, 'comparisons': 896, 'cycles': 598, 'II': 300, 'last': 2398}
+{'code': 'u7', 'frames': 11, 'comparisons': 1408, 'cycles': 799, 'II': 300, 'last': 3799}
+{'code': 'u9', 'frames': 10, 'comparisons': 1280, 'cycles': 1097, 'II': 350, 'last': 4247}
+{'code': 'u11', 'frames': 9, 'comparisons': 1152, 'cycles': 1506, 'II': 502, 'last': 5522}
+{'code': 'u13', 'frames': 12, 'comparisons': 1536, 'cycles': 2015, 'II': 686, 'last': 9561}
+{'code': 'u15', 'frames': 12, 'comparisons': 1536, 'cycles': 2612, 'II': 902, 'last': 12534}
+{'code': 'r5', 'frames': 8, 'comparisons': 1024, 'cycles': 526, 'II': 300, 'last': 2626}
+{'code': 'r7', 'frames': 10, 'comparisons': 1280, 'cycles': 640, 'II': 300, 'last': 3340}
+{'code': 'r9', 'frames': 11, 'comparisons': 1408, 'cycles': 784, 'II': 300, 'last': 3784}
+{'code': 'r11', 'frames': 11, 'comparisons': 1408, 'cycles': 959, 'II': 302, 'last': 3979}
+{'code': 'r13', 'frames': 12, 'comparisons': 1536, 'cycles': 1223, 'II': 398, 'last': 5601}
+{'code': 'r15', 'frames': 11, 'comparisons': 1408, 'cycles': 1537, 'II': 510, 'last': 6637}

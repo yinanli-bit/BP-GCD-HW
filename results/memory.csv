@@ -1,0 +1,325 @@
+code,name,banks,depth,width,ports,type,bits
+u5,G,32,21,32,1R,ROM,21504
+u5,mask,32,1,41,1R,ROM,1312
+u5,maskReg,8,1,41,rotate,FF,328
+u5,F,32,21,6,1R,ROM,4032
+u5,T0,2,20,32,1R,ROM,1280
+u5,tails,1,4,144,1R,ROM,576
+u5,rho,16,11,48,2R or 1W,RAM,8448
+u5,rhoDE,4,11,48,2R or 1W,RAM,2112
+u5,hard,4,1,41,taps,FF,164
+u5,v,4,1,41,taps,FF,164
+u5,syndrome,2,1,20,taps,FF,40
+u5,dispatch,4,8,4,taps,FF,128
+u5,list,8,6,128,1R or 1W,RAM,6144
+u5,special,6,3,16,1R or 1W,RAM,288
+u5,loss,2,64,18,taps,FF,2304
+u5,delay,8,82,13,1R+1W,RAM,8528
+u5,columns,8,13,41,rotate,FF,4264
+u5,projection,8,2,41,taps,FF,656
+u5,route,8,5,59,taps,FF,2360
+u5,Sbuffer,8,12,24,taps,FF,2304
+u5,steerMask,8,1,156,taps,FF,1248
+u5,SD,8,12,54,cells,FF,5184
+u5,local,8,1,1332,taps,FF,10656
+u5,table,8,8,19,taps,FF,1216
+u5,risk,2,16,21,taps,FF,672
+u5,expand,64,1,60,taps,FF,3840
+u5,score,16,1,61,taps,FF,976
+u7,G,32,43,48,1R,ROM,66048
+u7,mask,32,1,85,1R,ROM,2720
+u7,maskReg,8,1,85,rotate,FF,680
+u7,F,32,43,7,1R,ROM,9632
+u7,T0,2,42,48,1R,ROM,4032
+u7,tails,1,4,144,1R,ROM,576
+u7,rho,16,22,48,2R or 1W,RAM,16896
+u7,rhoDE,6,22,48,2R or 1W,RAM,6336
+u7,hard,6,1,85,taps,FF,510
+u7,v,6,1,85,taps,FF,510
+u7,syndrome,2,1,42,taps,FF,84
+u7,dispatch,6,8,4,taps,FF,192
+u7,list,16,12,128,1R or 1W,RAM,24576
+u7,special,6,6,16,1R or 1W,RAM,576
+u7,loss,4,64,19,taps,FF,4864
+u7,delay,8,170,13,1R+1W,RAM,17680
+u7,columns,8,13,85,rotate,FF,8840
+u7,projection,8,2,85,taps,FF,1360
+u7,route,8,5,104,taps,FF,4160
+u7,Sbuffer,8,12,26,taps,FF,2496
+u7,steerMask,8,1,156,taps,FF,1248
+u7,SD,8,12,57,cells,FF,5472
+u7,local,8,1,1332,taps,FF,10656
+u7,table,8,8,19,taps,FF,1216
+u7,risk,2,16,22,taps,FF,704
+u7,expand,64,1,61,taps,FF,3904
+u7,score,16,1,62,taps,FF,992
+u9,G,32,73,80,1R,ROM,186880
+u9,mask,32,1,145,1R,ROM,4640
+u9,maskReg,8,1,145,rotate,FF,1160
+u9,F,32,73,8,1R,ROM,18688
+u9,T0,2,72,80,1R,ROM,11520
+u9,tails,1,4,144,1R,ROM,576
+u9,rho,16,37,48,2R or 1W,RAM,28416
+u9,rhoDE,6,37,48,2R or 1W,RAM,10656
+u9,hard,6,1,145,taps,FF,870
+u9,v,6,1,145,taps,FF,870
+u9,syndrome,2,1,72,taps,FF,144
+u9,dispatch,6,8,4,taps,FF,192
+u9,list,16,20,128,1R or 1W,RAM,40960
+u9,special,6,10,16,1R or 1W,RAM,960
+u9,loss,4,64,20,taps,FF,5120
+u9,delay,8,290,13,1R+1W,RAM,30160
+u9,columns,8,13,145,rotate,FF,15080
+u9,projection,8,2,145,taps,FF,2320
+u9,route,8,5,165,taps,FF,6600
+u9,Sbuffer,8,12,28,taps,FF,2688
+u9,steerMask,8,1,156,taps,FF,1248
+u9,SD,8,12,60,cells,FF,5760
+u9,local,8,1,1332,taps,FF,10656
+u9,table,8,8,19,taps,FF,1216
+u9,risk,2,16,23,taps,FF,736
+u9,expand,64,1,62,taps,FF,3968
+u9,score,16,1,63,taps,FF,1008
+u11,G,32,111,112,1R,ROM,397824
+u11,mask,32,1,221,1R,ROM,7072
+u11,maskReg,8,1,221,rotate,FF,1768
+u11,F,32,111,8,1R,ROM,28416
+u11,T0,2,110,112,1R,ROM,24640
+u11,tails,1,4,144,1R,ROM,576
+u11,rho,16,56,48,2R or 1W,RAM,43008
+u11,rhoDE,6,56,48,2R or 1W,RAM,16128
+u11,hard,6,1,221,taps,FF,1326
+u11,v,6,1,221,taps,FF,1326
+u11,syndrome,2,1,110,taps,FF,220
+u11,dispatch,6,8,4,taps,FF,192
+u11,list,16,28,128,1R or 1W,RAM,57344
+u11,special,6,14,16,1R or 1W,RAM,1344
+u11,loss,4,64,20,taps,FF,5120
+u11,delay,8,442,13,1R+1W,RAM,45968
+u11,columns,8,13,221,rotate,FF,22984
+u11,projection,8,2,221,taps,FF,3536
+u11,route,8,5,241,taps,FF,9640
+u11,Sbuffer,8,12,28,taps,FF,2688
+u11,steerMask,8,1,156,taps,FF,1248
+u11,SD,8,12,60,cells,FF,5760
+u11,local,8,1,1332,taps,FF,10656
+u11,table,8,8,19,taps,FF,1216
+u11,risk,2,16,23,taps,FF,736
+u11,expand,64,1,62,taps,FF,3968
+u11,score,16,1,63,taps,FF,1008
+u13,G,32,157,160,1R,ROM,803840
+u13,mask,32,1,313,1R,ROM,10016
+u13,maskReg,8,1,313,rotate,FF,2504
+u13,F,32,157,9,1R,ROM,45216
+u13,T0,2,156,160,1R,ROM,49920
+u13,tails,1,4,144,1R,ROM,576
+u13,rho,16,79,48,2R or 1W,RAM,60672
+u13,rhoDE,6,79,48,2R or 1W,RAM,22752
+u13,hard,6,1,313,taps,FF,1878
+u13,v,6,1,313,taps,FF,1878
+u13,syndrome,2,1,156,taps,FF,312
+u13,dispatch,6,8,4,taps,FF,192
+u13,list,16,40,128,1R or 1W,RAM,81920
+u13,special,6,20,16,1R or 1W,RAM,1920
+u13,loss,4,64,21,taps,FF,5376
+u13,delay,8,626,13,1R+1W,RAM,65104
+u13,columns,8,13,313,rotate,FF,32552
+u13,projection,8,2,313,taps,FF,5008
+u13,route,8,5,334,taps,FF,13360
+u13,Sbuffer,8,12,30,taps,FF,2880
+u13,steerMask,8,1,156,taps,FF,1248
+u13,SD,8,12,63,cells,FF,6048
+u13,local,8,1,1332,taps,FF,10656
+u13,table,8,8,19,taps,FF,1216
+u13,risk,2,16,24,taps,FF,768
+u13,expand,64,1,63,taps,FF,4032
+u13,score,16,1,64,taps,FF,1024
+u15,G,32,211,224,1R,ROM,1512448
+u15,mask,32,1,421,1R,ROM,13472
+u15,maskReg,8,1,421,rotate,FF,3368
+u15,F,32,211,9,1R,ROM,60768
+u15,T0,2,210,224,1R,ROM,94080
+u15,tails,1,4,144,1R,ROM,576
+u15,rho,16,106,48,2R or 1W,RAM,81408
+u15,rhoDE,6,106,48,2R or 1W,RAM,30528
+u15,hard,6,1,421,taps,FF,2526
+u15,v,6,1,421,taps,FF,2526
+u15,syndrome,2,1,210,taps,FF,420
+u15,dispatch,6,8,4,taps,FF,192
+u15,list,16,54,128,1R or 1W,RAM,110592
+u15,special,6,27,16,1R or 1W,RAM,2592
+u15,loss,4,64,21,taps,FF,5376
+u15,delay,8,842,13,1R+1W,RAM,87568
+u15,columns,8,13,421,rotate,FF,43784
+u15,projection,8,2,421,taps,FF,6736
+u15,route,8,5,442,taps,FF,17680
+u15,Sbuffer,8,12,30,taps,FF,2880
+u15,steerMask,8,1,156,taps,FF,1248
+u15,SD,8,12,63,cells,FF,6048
+u15,local,8,1,1332,taps,FF,10656
+u15,table,8,8,19,taps,FF,1216
+u15,risk,2,16,24,taps,FF,768
+u15,expand,64,1,63,taps,FF,4032
+u15,score,16,1,64,taps,FF,1024
+r5,G,32,13,16,1R,ROM,6656
+r5,mask,32,1,25,1R,ROM,800
+r5,maskReg,8,1,25,rotate,FF,200
+r5,F,32,13,5,1R,ROM,2080
+r5,T0,2,12,16,1R,ROM,384
+r5,tails,1,4,144,1R,ROM,576
+r5,rho,16,7,48,2R or 1W,RAM,5376
+r5,rhoDE,4,7,48,2R or 1W,RAM,1344
+r5,hard,4,1,25,taps,FF,100
+r5,v,4,1,25,taps,FF,100
+r5,syndrome,2,1,12,taps,FF,24
+r5,dispatch,4,8,4,taps,FF,128
+r5,list,8,4,128,1R or 1W,RAM,4096
+r5,special,6,2,16,1R or 1W,RAM,192
+r5,loss,2,64,17,taps,FF,2176
+r5,delay,8,50,13,1R+1W,RAM,5200
+r5,columns,8,13,25,rotate,FF,2600
+r5,projection,8,2,25,taps,FF,400
+r5,route,8,5,42,taps,FF,1680
+r5,Sbuffer,8,12,22,taps,FF,2112
+r5,steerMask,8,1,156,taps,FF,1248
+r5,SD,8,12,51,cells,FF,4896
+r5,local,8,1,1332,taps,FF,10656
+r5,table,8,8,19,taps,FF,1216
+r5,risk,2,16,20,taps,FF,640
+r5,expand,64,1,59,taps,FF,3776
+r5,score,16,1,60,taps,FF,960
+r7,G,32,25,32,1R,ROM,25600
+r7,mask,32,1,49,1R,ROM,1568
+r7,maskReg,8,1,49,rotate,FF,392
+r7,F,32,25,6,1R,ROM,4800
+r7,T0,2,24,32,1R,ROM,1536
+r7,tails,1,4,144,1R,ROM,576
+r7,rho,16,13,48,2R or 1W,RAM,9984
+r7,rhoDE,4,13,48,2R or 1W,RAM,2496
+r7,hard,4,1,49,taps,FF,196
+r7,v,4,1,49,taps,FF,196
+r7,syndrome,2,1,24,taps,FF,48
+r7,dispatch,4,8,4,taps,FF,128
+r7,list,8,8,128,1R or 1W,RAM,8192
+r7,special,6,4,16,1R or 1W,RAM,384
+r7,loss,2,64,18,taps,FF,2304
+r7,delay,8,98,13,1R+1W,RAM,10192
+r7,columns,8,13,49,rotate,FF,5096
+r7,projection,8,2,49,taps,FF,784
+r7,route,8,5,67,taps,FF,2680
+r7,Sbuffer,8,12,24,taps,FF,2304
+r7,steerMask,8,1,156,taps,FF,1248
+r7,SD,8,12,54,cells,FF,5184
+r7,local,8,1,1332,taps,FF,10656
+r7,table,8,8,19,taps,FF,1216
+r7,risk,2,16,21,taps,FF,672
+r7,expand,64,1,60,taps,FF,3840
+r7,score,16,1,61,taps,FF,976
+r9,G,32,41,48,1R,ROM,62976
+r9,mask,32,1,81,1R,ROM,2592
+r9,maskReg,8,1,81,rotate,FF,648
+r9,F,32,41,7,1R,ROM,9184
+r9,T0,2,40,48,1R,ROM,3840
+r9,tails,1,4,144,1R,ROM,576
+r9,rho,16,21,48,2R or 1W,RAM,16128
+r9,rhoDE,6,21,48,2R or 1W,RAM,6048
+r9,hard,6,1,81,taps,FF,486
+r9,v,6,1,81,taps,FF,486
+r9,syndrome,2,1,40,taps,FF,80
+r9,dispatch,6,8,4,taps,FF,192
+r9,list,16,12,128,1R or 1W,RAM,24576
+r9,special,6,6,16,1R or 1W,RAM,576
+r9,loss,4,64,19,taps,FF,4864
+r9,delay,8,162,13,1R+1W,RAM,16848
+r9,columns,8,13,81,rotate,FF,8424
+r9,projection,8,2,81,taps,FF,1296
+r9,route,8,5,100,taps,FF,4000
+r9,Sbuffer,8,12,26,taps,FF,2496
+r9,steerMask,8,1,156,taps,FF,1248
+r9,SD,8,12,57,cells,FF,5472
+r9,local,8,1,1332,taps,FF,10656
+r9,table,8,8,19,taps,FF,1216
+r9,risk,2,16,22,taps,FF,704
+r9,expand,64,1,61,taps,FF,3904
+r9,score,16,1,62,taps,FF,992
+r11,G,32,61,64,1R,ROM,124928
+r11,mask,32,1,121,1R,ROM,3872
+r11,maskReg,8,1,121,rotate,FF,968
+r11,F,32,61,7,1R,ROM,13664
+r11,T0,2,60,64,1R,ROM,7680
+r11,tails,1,4,144,1R,ROM,576
+r11,rho,16,31,48,2R or 1W,RAM,23808
+r11,rhoDE,6,31,48,2R or 1W,RAM,8928
+r11,hard,6,1,121,taps,FF,726
+r11,v,6,1,121,taps,FF,726
+r11,syndrome,2,1,60,taps,FF,120
+r11,dispatch,6,8,4,taps,FF,192
+r11,list,16,16,128,1R or 1W,RAM,32768
+r11,special,6,8,16,1R or 1W,RAM,768
+r11,loss,4,64,19,taps,FF,4864
+r11,delay,8,242,13,1R+1W,RAM,25168
+r11,columns,8,13,121,rotate,FF,12584
+r11,projection,8,2,121,taps,FF,1936
+r11,route,8,5,140,taps,FF,5600
+r11,Sbuffer,8,12,26,taps,FF,2496
+r11,steerMask,8,1,156,taps,FF,1248
+r11,SD,8,12,57,cells,FF,5472
+r11,local,8,1,1332,taps,FF,10656
+r11,table,8,8,19,taps,FF,1216
+r11,risk,2,16,22,taps,FF,704
+r11,expand,64,1,61,taps,FF,3904
+r11,score,16,1,62,taps,FF,992
+r13,G,32,85,96,1R,ROM,261120
+r13,mask,32,1,169,1R,ROM,5408
+r13,maskReg,8,1,169,rotate,FF,1352
+r13,F,32,85,8,1R,ROM,21760
+r13,T0,2,84,96,1R,ROM,16128
+r13,tails,1,4,144,1R,ROM,576
+r13,rho,16,43,48,2R or 1W,RAM,33024
+r13,rhoDE,6,43,48,2R or 1W,RAM,12384
+r13,hard,6,1,169,taps,FF,1014
+r13,v,6,1,169,taps,FF,1014
+r13,syndrome,2,1,84,taps,FF,168
+r13,dispatch,6,8,4,taps,FF,192
+r13,list,16,22,128,1R or 1W,RAM,45056
+r13,special,6,11,16,1R or 1W,RAM,1056
+r13,loss,4,64,20,taps,FF,5120
+r13,delay,8,338,13,1R+1W,RAM,35152
+r13,columns,8,13,169,rotate,FF,17576
+r13,projection,8,2,169,taps,FF,2704
+r13,route,8,5,189,taps,FF,7560
+r13,Sbuffer,8,12,28,taps,FF,2688
+r13,steerMask,8,1,156,taps,FF,1248
+r13,SD,8,12,60,cells,FF,5760
+r13,local,8,1,1332,taps,FF,10656
+r13,table,8,8,19,taps,FF,1216
+r13,risk,2,16,23,taps,FF,736
+r13,expand,64,1,62,taps,FF,3968
+r13,score,16,1,63,taps,FF,1008
+r15,G,32,113,112,1R,ROM,404992
+r15,mask,32,1,225,1R,ROM,7200
+r15,maskReg,8,1,225,rotate,FF,1800
+r15,F,32,113,8,1R,ROM,28928
+r15,T0,2,112,112,1R,ROM,25088
+r15,tails,1,4,144,1R,ROM,576
+r15,rho,16,57,48,2R or 1W,RAM,43776
+r15,rhoDE,6,57,48,2R or 1W,RAM,16416
+r15,hard,6,1,225,taps,FF,1350
+r15,v,6,1,225,taps,FF,1350
+r15,syndrome,2,1,112,taps,FF,224
+r15,dispatch,6,8,4,taps,FF,192
+r15,list,16,30,128,1R or 1W,RAM,61440
+r15,special,6,15,16,1R or 1W,RAM,1440
+r15,loss,4,64,20,taps,FF,5120
+r15,delay,8,450,13,1R+1W,RAM,46800
+r15,columns,8,13,225,rotate,FF,23400
+r15,projection,8,2,225,taps,FF,3600
+r15,route,8,5,245,taps,FF,9800
+r15,Sbuffer,8,12,28,taps,FF,2688
+r15,steerMask,8,1,156,taps,FF,1248
+r15,SD,8,12,60,cells,FF,5760
+r15,local,8,1,1332,taps,FF,10656
+r15,table,8,8,19,taps,FF,1216
+r15,risk,2,16,23,taps,FF,736
+r15,expand,64,1,62,taps,FF,3968
+r15,score,16,1,63,taps,FF,1008
