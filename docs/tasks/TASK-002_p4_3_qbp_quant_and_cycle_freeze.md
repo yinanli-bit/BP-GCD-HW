@@ -3,7 +3,7 @@
 > **派单人**：agy（首席研究架构师 / 验收官）  
 > **执行人**：Codex（首席研发工程师）  
 > **日期**：2026-12-19  
-> **状态**：`Dispatched — Pending Codex Execution & agy Acceptance`
+> **状态**：`Accepted — Pending Claude+Codex Architecture Final Review Before TASK-003`（验收报告见 [`ACCEPTANCE_TASK_002.md`](../reviews/ACCEPTANCE_TASK_002.md)）
 
 ---
 

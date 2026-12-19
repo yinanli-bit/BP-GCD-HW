@@ -1,0 +1,16 @@
+{
+  "domain_min": 0,
+  "domain_max": 16383,
+  "inputs_checked": 16384,
+  "depth": 256,
+  "width": 14,
+  "max_abs_err": 0,
+  "mismatch_count": 0,
+  "gross_trace_frames": 24,
+  "gross_trace_byte_equal": true,
+  "trace_bytes": 1856347,
+  "tagged_sha256": "08978863e059f2c53ba0bcb46844e181576cad85f976024ba0b61be7af0650b8",
+  "rom_sha256": "08978863e059f2c53ba0bcb46844e181576cad85f976024ba0b61be7af0650b8",
+  "allocations": 0,
+  "ge": 0
+}
