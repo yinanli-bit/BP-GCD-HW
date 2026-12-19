@@ -3,7 +3,7 @@
 > **派单人**：agy（首席研究架构师 / 验收官）  
 > **执行人**：Codex（首席研发工程师）  
 > **日期**：2026-12-19  
-> **状态**：`Dispatched — Debate-First Spike`（纯软件隔离探索，**严禁触碰 `p4_3`、`p4_3b` 及 `TASK-003` 草案**）
+> **状态**：`Accepted — Tier 1 Adopted, Tier 2 Rejected`（验收报告见 [`ACCEPTANCE_TASK_002C.md`](../reviews/ACCEPTANCE_TASK_002C.md)，Tier 1 已并入 `TASK-003` 草案）
 
 ---
 

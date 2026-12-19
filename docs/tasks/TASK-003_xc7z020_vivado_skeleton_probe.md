@@ -3,16 +3,20 @@
 > **派单人**：agy（首席研究架构师 / 验收官）  
 > **执行人**：Codex（首席研发工程师）  
 > **日期**：2026-12-19  
-> **状态**：**`Draft — Pending Claude Final Review & User Sign-Off（暂不派发给 Codex）`**
+> **状态**：**`Draft — Tier 1 Merged; Pending Git Tag & Claude Final Review（暂不派发给 Codex）`**
 
 ---
 
 ## 1. 任务元信息与冻结输入
 
-- **唯一冻结参数卡**：[`results/p4_3b/b4_task003_card.json`](../../results/p4_3b/b4_task003_card.json)（已通过 [`ACCEPTANCE_TASK_002B.md`](../reviews/ACCEPTANCE_TASK_002B.md) 黑盒验收）
+- **冻结输入契约**：
+  - 核心参数卡：[`results/p4_3b/b4_task003_card.json`](../../results/p4_3b/b4_task003_card.json)（已通过 [`ACCEPTANCE_TASK_002B.md`](../reviews/ACCEPTANCE_TASK_002B.md) 黑盒验收）
+  - **Tier 1 前端静态排程表**：[`results/p4_3c/c3_tier1_schedule.json`](../../results/p4_3c/c3_tier1_schedule.json)（已通过 [`ACCEPTANCE_TASK_002C.md`](../reviews/ACCEPTANCE_TASK_002C.md) 黑盒验收并由用户拍板 **Adopt Tier 1 / Reject Tier 2**）
   - **目标实板器件**：**`xc7z020clg400-2`（`XC7Z020-2CLG400I`，工业级 `-2` 速级）**；主约束 **`100 MHz`（10.0 ns）与 `125 MHz`（8.0 ns）** 双频点（可另留 `-1` 速级参考脚本但不作准入门槛）。
-  - **冻结架构参数**：`QC_ENABLE=0`、双轴并行、**`K=1` 主攻**（`generate` 保留 **`K=2`** 对照）、`P=S=8`、1 点/拍扫描、`j_fold=4`、`DOA_REG=1`（2 拍读延迟）、`u8.4` $\rho$、`PW` 首项胜 + 波次流式折叠 `W_anchor`；前端 `Layered-Check-Color-XZ_6_8_6`（4-lane, 8 色×18 行, `alpha=3/4`, 无阻尼, `Tmax=6`, `534` 拍/轮）、`CH/λ/C2V = s10.5`、`APP/V2C = s13.5`、`SWT = u13`、**8 份 `256×14` 分布式常量 ROM + 共享 `marginal`**、`handoff = 36×192b`。
-  - **参考周期（Gross `B128`）**：`QBP=3,458` 拍（满轮）、`GCD(K=1)=2,601` 拍、`L_e2e_worst(K=1)=6,059` 拍、`II_e2e=3,458` 拍（`K=2`: `GCD=1,714`, `L_e2e_worst=5,172`）。
+  - **冻结架构参数**：`QC_ENABLE=0`、双轴并行、**`K=1` 主攻**（`generate` 保留 **`K=2`** 对照）、`P=S=8`、1 点/拍扫描、`j_fold=4`、`DOA_REG=1`（2 拍读延迟）、`u8.4` $\rho$、`PW` 首项胜 + 波次流式折叠 `W_anchor`；前端 `Layered-Check-Color-XZ_6_8_6`（**4-lane + Tier 1 静态 4 元组银行置换 & 连续跨层发射表**, `alpha=3/4`, 无阻尼, `Tmax=6`, 固定写回偏移 `O=17`, `pad=2`）、`CH/λ/C2V = s10.5`、`APP/V2C = s13.5`、`SWT = u13`、**8 份 `256×14` 分布式常量 ROM + 共享 `marginal`**、`handoff = 36×192b`（Gross）/ `21×192b`（R9）。
+  - **参考周期（Tier 1 合并后）**：
+    - **`Gross B128`**：`init=216`, `per_iter=311`（`288+0+17+6`）, `transfer=38`, `QBP=2,120` 拍（满轮, 较原 `3,458` 降 **`38.69%`**）；`K=1`: `GCD=2,601`, `II_gcd=1,776`, `L_e2e_worst=4,721`（快于原 `K=2` 的 `5,172`）, `II_e2e=2,120`（与 `K=1` GCD 近 `1:1`）, `L_e2e_avg(p=0.03)=645.53`, `L_e2e_avg(p=0.10)=1,890.85`；解析核预算 `23,148 LUT6 (43.5%) / 24,250 FF / 50.0 BRAM36 / 32 DSP48E1`（`K=2`: `GCD=1,714`, `L_e2e_worst=3,834`, `II_e2e=2,120`）。
+    - **`R9 C64`**：`init=72`, `per_iter=116`（`80+13+17+6`）, `transfer=23`, `QBP=791` 拍（满轮）；`K=1`: `GCD=1,537`, `II_gcd=1,008`, `L_e2e_worst=2,328`, `II_e2e=1,008`（GCD 托底；背靠背连续触发需按 `217` 拍限速/冷却）。
 - **投稿时间红线与范围裁剪（2027 年 3–4 月：FPL / ASAP / SiPS / IEEE TCAS-II）**：
   - **只做 4 个独立可综合切片 + Verilator 逐拍功能对拍 + Vivado Post-Implementation 实测报告**；
   - **本轮明确不做**：不重写 UltraScale+ 12-lane 双帧交织新 QBP 前端；不做完整整机顶层 AXI 联调比特流（实板联调留给 `TASK-004`，聚焦 **`R9 + Gross`**、余力加 `R13`）；不启用 `QC_ENABLE`。
@@ -26,7 +30,7 @@
   - `vivado/skeleton/`（Non-Project Tcl 一键脚本、XDC 约束、`VIVADO_BIN` 参数化入口）
   - `results/task_003/`（Post-Implementation 原始报告摘要 CSV、关键路径摘录、`TASK_003_VIVADO_REPORT.md`、日志）
   - `build/task_003/`（Verilator 二进制、Vivado checkpoint / log / tmp）
-- **严禁修改黑名单**：`reference/`、`reference.sha256`、`results.sha256`、`results/{gate_7020,p4_3,p4_3b}/`、`experiments/{gate_7020,p4_3,p4_3b}/`、`codes/`、`model/`、`architecture/`、`verification/`、`docs/`、`literature/`、`tests/acceptance/`、`../BP_LCGCD_CProject`。
+- **严禁修改黑名单**：`reference/`、`reference.sha256`、`results.sha256`、`results/{gate_7020,p4_3,p4_3b,p4_3c}/`、`experiments/{gate_7020,p4_3,p4_3b,p4_3c}/`、`codes/`、`model/`、`architecture/`、`verification/`、`docs/`、`literature/`、`tests/acceptance/`、`../BP_LCGCD_CProject`。
 - **工具链说明**：WSL 中已就绪 **`/usr/local/bin/verilator`**（用于全自动零许可 RTL 逐比特对拍）；**Vivado 不在 WSL 默认 `PATH` 中**，脚本必须支持 `VIVADO_BIN=/path/to/vivado`（Windows/WSL 双路径兼容）并在缺少 Vivado 时干净完成 Verilator 回归且显式标注 `VIVADO_PENDING`，**严禁虚构任何综合/布线数值**。
 
 ---
@@ -44,17 +48,21 @@
 
 ---
 
-### WP-3.2 切片 ②：4-Lane 分层 QBP 前端切片（`256×14` ROM + 共享 `marginal`）
+### WP-3.2 切片 ②：4-Lane 分层 QBP 前端切片（Tier 1 静态发射表 + `256×14` ROM + 共享 `marginal`）
 1. **功能与结构要求**：
-   - 实现完整 `XZ_6_8_6`（4-lane, 8 色×18 行, `alpha=3/4`, 无阻尼, `Tmax=6`, `s10.5` `CH/λ/C2V`, `s13.5` `APP/V2C`, `u13` `SWT`, `u8.4` $\rho$）前端；
+   - 实现完整 `XZ_6_8_6`（4-lane, `alpha=3/4`, 无阻尼, `Tmax=6`, `s10.5` `CH/λ/C2V`, `s13.5` `APP/V2C`, `u13` `SWT`, `u8.4` $\rho$）前端，严格载入 **`results/p4_3c/c3_tier1_schedule.json`** 定义的 Tier 1 静态表（**零运行期动态仲裁，拒绝 Tier 2 `6-lane`**）：
+     - **编译期 4 元组 APP 银行置换**（`APP_addr = j // 4`；Gross 前/后 72 位分别采用两张 12 项周期表，见 `c3_tier1_schedule.json`）+ 私有 `C2V` 银行静态打包；
+     - **连续无空泡跨层发射流**（Gross `288` 拍 / R9 `93` 拍，`lookup` 单调递增、`gap_before = 0`、固定写回偏移 `O=17` / `pad=2`、流水携带 `(row_id, axis, valid)`、末层固定 `17` 拍排空 + `6` 拍综合征校验）；
+     - **交接与综合征逆映射**：复用 `4×4` APP 读开关做静态 4 路交接逆置换（每字 8-bit 选择、寄存对齐）送入 `192b × 36` 流式交接 FIFO，硬判/综合征连线在生成时按逆映射静态固定。
    - 实例化 **8 份 `256×14-bit` 分布式常量 ROM**（核实 Vivado 综合为纯 LUT6 + `MUXF7/F8` 组合/寄存 ROM，**0 DSP48E1**、0 可写 LUTRAM）；
    - 实现 **分时复用 `marginal`**（与 `QBP_commutation` 共用同一组 8 份 ROM 与 `soft` 算术单元，在交接窗口先算 X 后算 Z）+ **`192b × 36` 独立读写口流式交接 FIFO**（三块 72-bit `RAMB36E1`）。
-2. **Codex 提示的两项强制时序核验**：
+2. **三项强制时序与边界核验**：
    - **核验 A（3 拍 `soft` 关键路径）**：实测 `256×14` ROM 地址高位截断判零（`d >= 256 ? 0 : ROM[d]`）+ `MUXF7/F8` + **24-bit Q14 差分进位链**在 `XC7Z020-2` 的 **100 MHz / 125 MHz** 下能否稳过 3 拍窗口（报告该路径精确逻辑级数与布线占比）；
-   - **核验 B（交接 FIFO 末三拍并发读写）**：在 Verilator 中专门构造连续满载交接边界与下一帧 QBP 初始化重叠场景，实证**无需等待整帧写完即可流式读出，末三拍并发读写不同地址 0 冲突、0 丢数**。
+   - **核验 B（交接 FIFO 末三拍并发读写）**：在 Verilator 中专门构造连续满载交接边界与下一帧 QBP 初始化重叠场景，实证**无需等待整帧写完即可流式读出，末三拍并发读写不同地址 0 冲突、0 丢数**；
+   - **核验 C（Tier 1 连续跨层写后读边界与 GCD 背压）**：在 Verilator 中实证 `DOA_REG=1` 下 `Gross`（`min_read_after_write=3`）与 `R9`（`min_read_after_write=1`）连续发射 0 冲突、0 RAW/WAR，且 `R9` 在 `K=1` 下连续触发时可通过 `217` 拍冷却/背压保护单帧交接 FIFO 不溢出。
 3. **验证与摸底输出**：
-   - **Verilator 门**：1 轮零综合征早退 + 24 帧 `Gross` 真触发逐帧逐比特对比 `gross.integer_trace` 的最终 `APP`、`hard`、`rho (u8.4)`（0 差异）；
-   - **Vivado Post-Implementation（`100 MHz` & `125 MHz`）**：报告真实资源（确认 **0 DSP** 或如实记录推断结果）、$F_{\max}$、关键路径与布线拥塞等级。
+   - **Verilator 门**：`Gross`（`init=216, per_iter=311, L_qbp_worst=2,120`）与 `R9`（`init=72, per_iter=116, L_qbp_worst=791`）各执行 1 轮零综合征早退 + 24 帧真触发，逐帧逐比特对比 `gross.integer_trace` / `r9.integer_trace` 的最终 `APP`、`hard`、`rho (u8.4)`（0 差异）；
+   - **Vivado Post-Implementation（`100 MHz` & `125 MHz`）**：报告真实资源（确认 **0 DSP** 或如实记录推断结果、核验 Tier 1 静态选择/控制增量是否保持低开销）、$F_{\max}$、关键路径与布线拥塞等级。
 
 ---
 

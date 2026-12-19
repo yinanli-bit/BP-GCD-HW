@@ -9,6 +9,6 @@
 2. [`TASK-002_p4_3_qbp_quant_and_cycle_freeze.md`](TASK-002_p4_3_qbp_quant_and_cycle_freeze.md) — **P4-3 排雷、分层 QBP 选型、全链路定点与周期模型冻结**（状态：`Accepted — Tagged p4-3-task002-pass`，见 [`ACCEPTANCE_TASK_002.md`](../reviews/ACCEPTANCE_TASK_002.md)）
    - 涵盖 Gate 2.1（Gross `B128` 低噪声平层摸底与独立种子复核）、Gate 2.2（Flooding vs 分层/串行 QNMS 选型与 4-lane RAW 冒险校验）、Gate 2.3（胜出 QBP + 边缘化 + `u8.4` GCD 全链路定点闭环与 `943817` 复核）、Gate 2.4（`DOA_REG=1` 2 拍读延迟、显式 QBP 拍数与波次折叠 `W_anchor` 周期模型冻结）。
 3. [`TASK-002B_p4_3_refine_k1_rom_and_controls.md`](TASK-002B_p4_3_refine_k1_rom_and_controls.md) — **P4-3 瘦身精修（`K=1`、`256×14` ROM、`u16.4` vs `u8.4/u9.4` 与同前端基线对齐）**（状态：`Accepted — Tagged p4-3b-task002b-pass`，见 [`ACCEPTANCE_TASK_002B.md`](../reviews/ACCEPTANCE_TASK_002B.md)）
-4. [`TASK-002C_qbp_speedup_spike.md`](TASK-002C_qbp_speedup_spike.md) — **QBP 前端提速隔离探索单（Tier 1 纯离线排程 vs. Tier 2 6-lane，先辩论后执行）**（状态：`Dispatched — Debate-First Spike (Isolated Software Exploration)`）
-5. [`TASK-003_xc7z020_vivado_skeleton_probe.md`](TASK-003_xc7z020_vivado_skeleton_probe.md) — **`XC7Z020-2CLG400I` 最小核心骨架 Vivado 摸底 + `72×144` 在线 GE OOC 基线**（状态：**`Draft — Paused Pending Claude Final Review & TASK-002C`**）
+4. [`TASK-002C_qbp_speedup_spike.md`](TASK-002C_qbp_speedup_spike.md) — **QBP 前端提速隔离探索单（Tier 1 纯离线排程 vs. Tier 2 6-lane，先辩论后执行）**（状态：`Accepted — Tier 1 Adopted, Tier 2 Rejected`，见 [`ACCEPTANCE_TASK_002C.md`](../reviews/ACCEPTANCE_TASK_002C.md)）
+5. [`TASK-003_xc7z020_vivado_skeleton_probe.md`](TASK-003_xc7z020_vivado_skeleton_probe.md) — **`XC7Z020-2CLG400I` 最小核心骨架 Vivado 摸底 + `72×144` 在线 GE OOC 基线（已并入 Tier 1）**（状态：**`Draft — Tier 1 Merged; Pending Git Tag & Claude Final Review`**）
 6. [`TEMPLATE_TASK.md`](TEMPLATE_TASK.md) — 硬契约任务单标准模板。
