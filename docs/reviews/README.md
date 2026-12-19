@@ -9,6 +9,7 @@
 3. [`XC7Z020_ARCH_DECISION_P4_2.md`](XC7Z020_ARCH_DECISION_P4_2.md)：**XC7Z020 约束下的剪裁与最终拍板决策表**（吸收 Codex 反驳、纳入 Gross `[[144,12,12]]` 资源核算与双轨策略评估，供用户最终拍板）。
 4. [`ACCEPTANCE_TASK_001.md`](ACCEPTANCE_TASK_001.md)：**`TASK-001` 独立黑盒验收报告**（取证 16 分钟真实性、`WP1–WP5` 全检通过、WP4 自动回退候选 B、P4-3 建议锁定配置）。
 5. [`ACCEPTANCE_TASK_002.md`](ACCEPTANCE_TASK_002.md)：**`TASK-002` 独立黑盒验收报告**（Gate 2.1–2.4 全通过、现场 4 组冷分片字节级复核、深度剖析 QBP `II` 失衡与 `K=1`/PWL/`u9.4` 终审优化抓手）。
+6. [`ACCEPTANCE_TASK_002B.md`](ACCEPTANCE_TASK_002B.md)：**`TASK-002B` 独立黑盒验收报告**（`K=1`、`256×14` ROM 0 误差、`u8.4` 锁定、`U9 943817` 核验、同前端 OSD/纯 QBP 基线全通过）。
 
 ## 评审约定
 

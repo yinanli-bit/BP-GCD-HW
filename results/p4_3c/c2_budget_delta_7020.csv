@@ -1,0 +1,19 @@
+code,variant,K,packet_bits,bram_edge_lookup,rom_copies,delta_LUT6,delta_FF,delta_BRAM36,delta_DSP48E1,LUT6,LUT_pct,FF,BRAM36_eq,DSP48E1,routing_risk,rtl_days_min,rtl_days_max,critical_path,delta_RAMB18E1,delta_RAMB36E1,delta_CNU_LUT,delta_commutation_LUT,delta_APP_update_LUT,delta_route_control_LUT,delta_ROM_LUT,delta_crossbar_LUT,delta_handoff_LUT,delta_FSM_LUT,delta_lane_FF,delta_handoff_FF,delta_FSM_FF,delta_MUXF7,delta_MUXF8,device,basis
+gross,Baseline,1,82,2,8,0,0,0.0,0,23100,43.421,24210,50.0,32,reference,0,0,frozen APP route and syndrome fanout,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,XC7Z020-2CLG400I,analytical
+gross,Baseline,2,82,2,8,0,0,0.0,0,36444,68.504,35706,56.0,64,reference,0,0,frozen APP route and syndrome fanout,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,XC7Z020-2CLG400I,analytical
+gross,Tier1,1,82,2,8,48,40,0.0,0,23148,43.511,24250,50.0,32,low,0.5,1,registered 4-way select and static syndrome wiring,0,0,0,0,0,0,0,0,16,32,0,16,24,0,0,XC7Z020-2CLG400I,analytical
+gross,Tier1,2,82,2,8,48,40,0.0,0,36492,68.594,35746,56.0,64,low,0.5,1,registered 4-way select and static syndrome wiring,0,0,0,0,0,0,0,0,16,32,0,16,24,0,0,XC7Z020-2CLG400I,analytical
+gross,Tier2,1,116,2,12,1964,3284,3.0,0,25064,47.113,27494,53.0,32,high,3,5,"39b bidirectional 6x6, 12 ROMs, full min-tree and 6-to-4 select",2,2,216,384,228,144,224,624,96,48,3156,96,32,580,56,XC7Z020-2CLG400I,analytical
+gross,Tier2,2,116,2,12,1964,3284,3.0,0,38408,72.195,38990,59.0,64,high,3,5,"39b bidirectional 6x6, 12 ROMs, full min-tree and 6-to-4 select",2,2,216,384,228,144,224,624,96,48,3156,96,32,580,56,XC7Z020-2CLG400I,analytical
+r9,Baseline,1,73,2,8,0,0,0.0,0,21058,39.583,20730,39.0,32,reference,0,0,frozen APP route and syndrome fanout,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,XC7Z020-2CLG400I,analytical
+r9,Baseline,2,73,2,8,0,0,0.0,0,32941,61.919,29876,45.0,64,reference,0,0,frozen APP route and syndrome fanout,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,XC7Z020-2CLG400I,analytical
+r9,Tier1,1,73,2,8,48,40,0.0,0,21106,39.673,20770,39.0,32,low,0.5,1,registered 4-way select and static syndrome wiring,0,0,0,0,0,0,0,0,16,32,0,16,24,0,0,XC7Z020-2CLG400I,analytical
+r9,Tier1,2,73,2,8,48,40,0.0,0,32989,62.009,29916,45.0,64,low,0.5,1,registered 4-way select and static syndrome wiring,0,0,0,0,0,0,0,0,16,32,0,16,24,0,0,XC7Z020-2CLG400I,analytical
+r9,Tier2,1,97,2,12,1932,3192,3.0,0,22990,43.214,23922,42.0,32,high,3,5,"39b bidirectional 6x6, 12 ROMs, full min-tree and 6-to-4 select",2,2,216,384,228,140,224,624,84,32,3084,84,24,580,56,XC7Z020-2CLG400I,analytical
+r9,Tier2,2,97,2,12,1932,3192,3.0,0,34873,65.551,33068,48.0,64,high,3,5,"39b bidirectional 6x6, 12 ROMs, full min-tree and 6-to-4 select",2,2,216,384,228,140,224,624,84,32,3084,84,24,580,56,XC7Z020-2CLG400I,analytical
+r13,Baseline,1,82,2,8,0,0,0.0,0,23696,44.541,25406,54.0,32,reference,0,0,frozen APP route and syndrome fanout,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,XC7Z020-2CLG400I,analytical
+r13,Baseline,2,82,2,8,0,0,0.0,0,37465,70.423,37752,60.0,64,reference,0,0,frozen APP route and syndrome fanout,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,XC7Z020-2CLG400I,analytical
+r13,Tier1,1,82,2,8,48,40,0.0,0,23744,44.632,25446,54.0,32,low,0.5,1,registered 4-way select and static syndrome wiring,0,0,0,0,0,0,0,0,16,32,0,16,24,0,0,XC7Z020-2CLG400I,analytical
+r13,Tier1,2,82,2,8,48,40,0.0,0,37513,70.513,37792,60.0,64,low,0.5,1,registered 4-way select and static syndrome wiring,0,0,0,0,0,0,0,0,16,32,0,16,24,0,0,XC7Z020-2CLG400I,analytical
+r13,Tier2,1,110,2,12,1948,3276,3.0,0,25644,48.203,28682,57.0,32,high,3,5,"39b bidirectional 6x6, 12 ROMs, full min-tree and 6-to-4 select",2,2,216,384,228,144,224,624,96,32,3156,96,24,580,56,XC7Z020-2CLG400I,analytical
+r13,Tier2,2,110,2,12,1948,3276,3.0,0,39413,74.085,41028,63.0,64,high,3,5,"39b bidirectional 6x6, 12 ROMs, full min-tree and 6-to-4 select",2,2,216,384,228,144,224,624,96,32,3156,96,24,580,56,XC7Z020-2CLG400I,analytical
