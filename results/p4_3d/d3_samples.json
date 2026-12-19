@@ -1,0 +1,142 @@
+{
+  "exits": "1..6 matched, 7 trigger. First 100000 measured, last 5000 for warmup.",
+  "arrival_rng": "numpy PCG64 SeedSequence([943817, code_index, integer_percent]), order gross,r9,r13",
+  "samples": [
+    {
+      "code": "gross",
+      "p": 0.03,
+      "seed": 943817,
+      "path": "build/p4_3d/gross_p3.exits",
+      "N": 100000,
+      "warmup": 5000,
+      "sha256": "4349ab25061a3e88ca02ea93eac5a03b427b84065832f13c4bb59a2d27f2bebf",
+      "K1": {
+        "path": "build/p4_3d/gross_p3_k1.frames.csv.gz",
+        "sha256": "c2288f090b386e48d89a61e9a15b3bdee106e3044ec5c46ccd6ca7a7475eb880"
+      },
+      "K2": {
+        "path": "build/p4_3d/gross_p3_k2.frames.csv.gz",
+        "sha256": "fc27ea6d6480b0aac806c14942283ee32695c2ad7a3ad21e2106918ab7ea12b5"
+      }
+    },
+    {
+      "code": "gross",
+      "p": 0.05,
+      "seed": 943817,
+      "path": "build/p4_3d/gross_p5.exits",
+      "N": 100000,
+      "warmup": 5000,
+      "sha256": "ccfeb37002bd4abaf27ce244c354857dafe53dd6b6f03a4f85daaaed2780bcd6",
+      "K1": {
+        "path": "build/p4_3d/gross_p5_k1.frames.csv.gz",
+        "sha256": "60eafd5f8497db042d0d3d89fb8abbc1bce2f1f1aae644eaa5072249ae01ab34"
+      },
+      "K2": {
+        "path": "build/p4_3d/gross_p5_k2.frames.csv.gz",
+        "sha256": "1de6d43c27ef02614f60ef3e0fdf62f03990a28e1a68a82d2c7c6bdf6cb9f7fe"
+      }
+    },
+    {
+      "code": "gross",
+      "p": 0.07,
+      "seed": 943817,
+      "path": "build/p4_3d/gross_p7.exits",
+      "N": 100000,
+      "warmup": 5000,
+      "sha256": "0c3b441ba3ef3b5e24cc77bcdee5762048292502ba2bc15ae1fa57fdc7646226",
+      "K1": {
+        "path": "build/p4_3d/gross_p7_k1.frames.csv.gz",
+        "sha256": "655ef289546e4040e322b1f207b6d55e3f5778d88f0dd7e8c5488fb219364180"
+      },
+      "K2": {
+        "path": "build/p4_3d/gross_p7_k2.frames.csv.gz",
+        "sha256": "6706939c92b318773b2e18c209fc982feba7d1f31cdd0c4b8535030fe3268240"
+      }
+    },
+    {
+      "code": "gross",
+      "p": 0.1,
+      "seed": 943817,
+      "path": "build/p4_3d/gross_p10.exits",
+      "N": 100000,
+      "warmup": 5000,
+      "sha256": "5b0268da2fb6e283652d5b8f4616f1164a9a6504b823ea3681e942e4a90b630e",
+      "K1": {
+        "path": "build/p4_3d/gross_p10_k1.frames.csv.gz",
+        "sha256": "ff6e23173e9b23171c0e90bf24dd26fa30db48e3b34e7cb7e23880787f506124"
+      },
+      "K2": {
+        "path": "build/p4_3d/gross_p10_k2.frames.csv.gz",
+        "sha256": "ac5cb013501d67b9eefb570010b493d6b7f3e7f9e1e0b617b2c164bcaf3417d6"
+      }
+    },
+    {
+      "code": "r9",
+      "p": 0.03,
+      "seed": 943817,
+      "path": "build/p4_3d/r9_p3.exits",
+      "N": 100000,
+      "warmup": 5000,
+      "sha256": "b8894321a2f1492b7efd52fe93239f35f1d17e0976ec159cc64c2a7c5b9313e3",
+      "K1": {
+        "path": "build/p4_3d/r9_p3_k1.frames.csv.gz",
+        "sha256": "5062ae97dc9541ec53b1859320151634f6826ee241fe02b31ef32d059f1eb32c"
+      },
+      "K2": {
+        "path": "build/p4_3d/r9_p3_k2.frames.csv.gz",
+        "sha256": "8b333eb7d0b8f942f55cccb331c6b735dd70e54ecef06821e628238adb5de55e"
+      }
+    },
+    {
+      "code": "r9",
+      "p": 0.1,
+      "seed": 943817,
+      "path": "build/p4_3d/r9_p10.exits",
+      "N": 100000,
+      "warmup": 5000,
+      "sha256": "0fffbec70e4f5c0dbc79c3a55aea0de92252713e237d6be634a92df9388327dc",
+      "K1": {
+        "path": "build/p4_3d/r9_p10_k1.frames.csv.gz",
+        "sha256": "a692db944a5de1d7bdc310a2313a20ee86ec73623f306b2a54cfed567325853a"
+      },
+      "K2": {
+        "path": "build/p4_3d/r9_p10_k2.frames.csv.gz",
+        "sha256": "f9297184fb403475abf91cfb24aed2dabdbfbbd1381269fd4f44272420f68f4a"
+      }
+    },
+    {
+      "code": "r13",
+      "p": 0.03,
+      "seed": 943817,
+      "path": "build/p4_3d/r13_p3.exits",
+      "N": 100000,
+      "warmup": 5000,
+      "sha256": "9c07a0b39703cdf515d7cf0dc8a462195dda013c37507c8a979fac00392c9259",
+      "K1": {
+        "path": "build/p4_3d/r13_p3_k1.frames.csv.gz",
+        "sha256": "38f715078ff2fd279cdd555847180a0074999f0a4bd6cd1d900fdcdb409d19c5"
+      },
+      "K2": {
+        "path": "build/p4_3d/r13_p3_k2.frames.csv.gz",
+        "sha256": "cabc6ef0284c451e6c44e6288671398b1732735a2ceb3299a930d434a4e2086a"
+      }
+    },
+    {
+      "code": "r13",
+      "p": 0.1,
+      "seed": 943817,
+      "path": "build/p4_3d/r13_p10.exits",
+      "N": 100000,
+      "warmup": 5000,
+      "sha256": "891437158cc329222e84ecc598a3a60d5f4128906d966c9a692cb4438cf3a45a",
+      "K1": {
+        "path": "build/p4_3d/r13_p10_k1.frames.csv.gz",
+        "sha256": "3d961d8e7313362b288f293bdb81a60d41e324b6d43f35b7d5516aab114d37e4"
+      },
+      "K2": {
+        "path": "build/p4_3d/r13_p10_k2.frames.csv.gz",
+        "sha256": "d0737bef39e9947cd1f59670cbc9ccbb43002837616b6fdccde90f5bf809cc11"
+      }
+    }
+  ]
+}

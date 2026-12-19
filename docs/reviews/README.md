@@ -11,6 +11,7 @@
 5. [`ACCEPTANCE_TASK_002.md`](ACCEPTANCE_TASK_002.md)：**`TASK-002` 独立黑盒验收报告**（Gate 2.1–2.4 全通过、现场 4 组冷分片字节级复核、深度剖析 QBP `II` 失衡与 `K=1`/PWL/`u9.4` 终审优化抓手）。
 6. [`ACCEPTANCE_TASK_002B.md`](ACCEPTANCE_TASK_002B.md)：**`TASK-002B` 独立黑盒验收报告**（`K=1`、`256×14` ROM 0 误差、`u8.4` 锁定、`U9 943817` 核验、同前端 OSD/纯 QBP 基线全通过）。
 7. [`ACCEPTANCE_TASK_002C.md`](ACCEPTANCE_TASK_002C.md)：**`TASK-002C` 独立黑盒验收报告**（Tier 1 静态映射+跨层错峰全通过并采纳，`Gross` 每轮 `534→311` / `II` `-38.69%`；Tier 2 `6-lane` 止损拒绝、归档论文 DSE 消融）。
+8. [`ACCEPTANCE_TASK_002D.md`](ACCEPTANCE_TASK_002D.md)：**`TASK-002D` 独立黑盒验收报告**（Pre-RTL 最终纯软件收口全通过：A1 `init=0` + 按触发交接、投毒 RAM 零差异、参数化 `O` 与三码 `gap=0` 最优性证书、6 份黄金轨迹钉死、`W=8` 主线锁死 / `W=16` 留作消融旋钮、`Gross K=1 II=1,943`）。
 
 ## 评审约定
 

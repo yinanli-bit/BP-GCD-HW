@@ -1,0 +1,99 @@
+{
+  "tag": "p4-3b-task002b-pass",
+  "commit": "de9039bd64692d9b52ee883de29db76c04b057b5",
+  "rebuild_command": "bash experiments/p4_3d/rebuild_golden.sh",
+  "source": "Use D scripts from this checkout, check all decoder sources against the B tag, no checkout or old build needed.",
+  "seed": 82031,
+  "p": 0.1,
+  "start": 0,
+  "limit": 5000,
+  "format": "u8.4",
+  "traces": {
+    "gross": {
+      "path": "build/p4_3d/gross.integer_trace",
+      "sha256": "08978863e059f2c53ba0bcb46844e181576cad85f976024ba0b61be7af0650b8",
+      "expected_sha256": "08978863e059f2c53ba0bcb46844e181576cad85f976024ba0b61be7af0650b8",
+      "bytes": 1856347,
+      "frames": 24,
+      "early": 1,
+      "matrix_sha256": [
+        "9165775604f7b52ecae8ec282f68bf70cf98131f664fff5c22e737f239ac382a",
+        "dd40e839fa3101e472a09081e0ad2a6b694db8b30c5b1b6f67366c9234a035e9",
+        "1c8bce0cbe7bf654d445e821b4a46eb8cdba4a303e4e2eb3924b08b93c998563"
+      ],
+      "command": "build/p4_3d/frozen build/p4_3d/gross/hx.txt build/p4_3d/gross/hz.txt 128 0.10 0 5000 82031 build/p4_3d/gross/frozen.spec 0 > build/p4_3d/gross.integer_trace"
+    },
+    "r9": {
+      "path": "build/p4_3d/r9.integer_trace",
+      "sha256": "96acae753c667ff1760ae7dd7654d40eb85946647240428da680faeaeee9a6c6",
+      "expected_sha256": "96acae753c667ff1760ae7dd7654d40eb85946647240428da680faeaeee9a6c6",
+      "bytes": 1557708,
+      "frames": 24,
+      "early": 1,
+      "matrix_sha256": [
+        "6c08df0cecaa1c0212021d9453ef51e1c5bbe3a7c83bd2232f6691beb74a11eb",
+        "4b7c1576b4ea2b579910ae8b114360c9a2f214fd044773df659d3566ce74d199",
+        "f4114f83289970b32b3671cc3f0dcccd8a16cd003c3b04e7c8be8d64e56c63a2"
+      ],
+      "command": "build/p4_3d/frozen build/p4_3d/r9/hx.txt build/p4_3d/r9/hz.txt 64 0.10 0 5000 82031 build/p4_3d/r9/frozen.spec 0 > build/p4_3d/r9.integer_trace"
+    },
+    "r13": {
+      "path": "build/p4_3d/r13.integer_trace",
+      "sha256": "a777372a7e4daea4aa3a5c3e43ab46182c7febcf007277fee8224ac0eb148ad2",
+      "expected_sha256": "a777372a7e4daea4aa3a5c3e43ab46182c7febcf007277fee8224ac0eb148ad2",
+      "bytes": 1921084,
+      "frames": 24,
+      "early": 1,
+      "matrix_sha256": [
+        "667a71dfc5d6478ca435e3d3de9b77770c8e464629ea1bfd141adb6e3f7b8b66",
+        "405da1605c1169f21b2ea388d3b3b9c6e2dc7d2d6c09fae2d490e929b750251a",
+        "c298959518de9486e60872f77c6551f4dbeaf0503653b2181f83c03e322ac884"
+      ],
+      "command": "build/p4_3d/frozen build/p4_3d/r13/hx.txt build/p4_3d/r13/hz.txt 64 0.10 0 5000 82031 build/p4_3d/r13/frozen.spec 0 > build/p4_3d/r13.integer_trace"
+    }
+  },
+  "historical_only": {
+    "u9": {
+      "path": "build/p4_3d/u9.integer_trace",
+      "sha256": "5995c00de5fdbc027f6753bf8d911533a9cd9f7b39036bb5b544f67ccd3d1c6d",
+      "expected_sha256": "5995c00de5fdbc027f6753bf8d911533a9cd9f7b39036bb5b544f67ccd3d1c6d",
+      "bytes": 1822429,
+      "frames": 24,
+      "early": 1,
+      "matrix_sha256": [
+        "9c376b083fef4899606d1c6f61bd3dd5beec367c764021d58fb0b533b88657c9",
+        "418d9c86fe37b3e442978a26fb09ff790b1979a551ed94b16a05f8fd583cb535",
+        "2ff82d552aa8224313e8a56dad6a43bb87fff2d7a366ccce6cf0a73df1ce1d66"
+      ],
+      "command": "build/p4_3d/frozen build/p4_3d/u9/hx.txt build/p4_3d/u9/hz.txt 64 0.10 0 5000 82031 build/p4_3d/u9/frozen.spec 0 > build/p4_3d/u9.integer_trace"
+    },
+    "u13": {
+      "path": "build/p4_3d/u13.integer_trace",
+      "sha256": "9f3c7dae403700be24229a9259e2bae922289445b8a2a78aa69d25e055cf7a2a",
+      "expected_sha256": "9f3c7dae403700be24229a9259e2bae922289445b8a2a78aa69d25e055cf7a2a",
+      "bytes": 4037312,
+      "frames": 24,
+      "early": 1,
+      "matrix_sha256": [
+        "72df713c5e4e6fe606650ffe49ca1bbc0c0a1e53e48664870b48477e5a3452ba",
+        "0da32132f694508811f28220fbf6a4f5cac20f748582a5f38cea4483c9569328",
+        "052cd7f94a7629a55a39fdce0ef7d39ee41b2547e994c7e69e5813011279bdce"
+      ],
+      "command": "build/p4_3d/frozen320 build/p4_3d/u13/hx.txt build/p4_3d/u13/hz.txt 64 0.10 0 5000 82031 build/p4_3d/u13/frozen.spec 0 > build/p4_3d/u13.integer_trace"
+    },
+    "u15": {
+      "path": "build/p4_3d/u15.integer_trace",
+      "sha256": "c67202a512e834d383e4ef807027e9efe362f7e187a301783eae1c72ba17766b",
+      "expected_sha256": "c67202a512e834d383e4ef807027e9efe362f7e187a301783eae1c72ba17766b",
+      "bytes": 6502890,
+      "frames": 24,
+      "early": 1,
+      "matrix_sha256": [
+        "a00e7609507747845575b0f155b2e456c9ed1170e99c6ead995a10b5c192e36d",
+        "318ebcf0d412dfbcfabc46558b8c5f556c68a2ced5417e12353e6669159a7580",
+        "ec8f2c1665a0ffddcbb50dd667bc123f76dbee67d6c3d52417a4f1a5cd9b9096"
+      ],
+      "command": "build/p4_3d/frozen448 build/p4_3d/u15/hx.txt build/p4_3d/u15/hz.txt 64 0.10 0 5000 82031 build/p4_3d/u15/frozen.spec 0 > build/p4_3d/u15.integer_trace"
+    }
+  }
+}
