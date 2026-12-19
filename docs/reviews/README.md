@@ -8,6 +8,7 @@
 2. [`CODEX_REBUTTAL_P4_2.md`](CODEX_REBUTTAL_P4_2.md)：**Codex 工程复核与回应**（结合 XC7Z020 原语、BRAM18 半块拼装、合库 `G` + 合槽 `list`、`R9` 反例及 1 天前置实验清单）。
 3. [`XC7Z020_ARCH_DECISION_P4_2.md`](XC7Z020_ARCH_DECISION_P4_2.md)：**XC7Z020 约束下的剪裁与最终拍板决策表**（吸收 Codex 反驳、纳入 Gross `[[144,12,12]]` 资源核算与双轨策略评估，供用户最终拍板）。
 4. [`ACCEPTANCE_TASK_001.md`](ACCEPTANCE_TASK_001.md)：**`TASK-001` 独立黑盒验收报告**（取证 16 分钟真实性、`WP1–WP5` 全检通过、WP4 自动回退候选 B、P4-3 建议锁定配置）。
+5. [`ACCEPTANCE_TASK_002.md`](ACCEPTANCE_TASK_002.md)：**`TASK-002` 独立黑盒验收报告**（Gate 2.1–2.4 全通过、现场 4 组冷分片字节级复核、深度剖析 QBP `II` 失衡与 `K=1`/PWL/`u9.4` 终审优化抓手）。
 
 ## 评审约定
 
